@@ -1,0 +1,129 @@
+{
+  "scenarios": [
+    {
+      "name": "场景一·只看左上用量",
+      "ok": true,
+      "detail": "17160 B (16.76 KiB) / 2 请求 / 可见像素 29349"
+    },
+    {
+      "name": "场景一·接着看右下累计用量",
+      "ok": true,
+      "detail": "32852 B (32.08 KiB) / 3 请求 / 可见像素 34533，上限 73728 B"
+    },
+    {
+      "name": "场景一·A2 细节区0逐像素保真",
+      "ok": true,
+      "detail": "canvas 与 /A2-0.png 差异字节 0，文件 sha256 与 dist 一致=true"
+    },
+    {
+      "name": "场景一·A2 细节区1逐像素保真",
+      "ok": true,
+      "detail": "canvas 与 /A2-1.png 差异字节 0，文件 sha256 与 dist 一致=true"
+    },
+    {
+      "name": "场景二·旧批准不使新稿可下载",
+      "ok": true,
+      "detail": "下载事件=无，界面提示=\"A2 未批准\""
+    },
+    {
+      "name": "场景二·A 第二稿下载逐字节一致",
+      "ok": true,
+      "detail": "文件名=A2.png，sha256 3157612729d2fe9a… 与 dist/A2.png 一致"
+    },
+    {
+      "name": "场景二·C 第一稿下载逐字节一致",
+      "ok": true,
+      "detail": "文件名=C1.png，与 dist/C1.png 一致"
+    },
+    {
+      "name": "场景三·甲的批准未给乙开放成片",
+      "ok": true,
+      "detail": "下载事件=无，界面提示=\"B1 未批准\""
+    },
+    {
+      "name": "场景三·乙 A 细节区逐像素保真",
+      "ok": true,
+      "detail": "差异字节 0"
+    },
+    {
+      "name": "场景三·乙批准后下载其真实成片",
+      "ok": true,
+      "detail": "文件名=A.png（乙的同名 A），与 dist/B1.png 一致"
+    },
+    {
+      "name": "场景三·甲的批准未被乙的校样覆盖",
+      "ok": true,
+      "detail": "回甲后 A2 下载一致=true，C1 下载一致=true"
+    }
+  ],
+  "startedAt": "2026-12-08T19:31:43.477Z",
+  "budget": {
+    "firstScreen": {
+      "requests": 1,
+      "bytes": 3243,
+      "items": [
+        {
+          "url": "/A1-overview.jpg",
+          "bytes": 3243
+        }
+      ]
+    },
+    "leftOnly": {
+      "requests": 2,
+      "bytes": 17160,
+      "items": [
+        {
+          "url": "/A2-overview.jpg",
+          "bytes": 3242
+        },
+        {
+          "url": "/A2-0.png",
+          "bytes": 13918
+        }
+      ],
+      "visiblePixels": {
+        "overviewRendered": [
+          179,
+          135
+        ],
+        "detail": [
+          72,
+          72
+        ],
+        "total": 29349
+      }
+    },
+    "leftThenRight": {
+      "requests": 3,
+      "bytes": 32852,
+      "items": [
+        {
+          "url": "/A2-overview.jpg",
+          "bytes": 3242
+        },
+        {
+          "url": "/A2-0.png",
+          "bytes": 13918
+        },
+        {
+          "url": "/A2-1.png",
+          "bytes": 15692
+        }
+      ],
+      "visiblePixels": {
+        "overviewRendered": [
+          179,
+          135
+        ],
+        "detail": [
+          72,
+          72
+        ],
+        "total": 34533
+      }
+    },
+    "budgetBytes": 73728
+  },
+  "finishedAt": "2026-12-08T19:31:46.788Z",
+  "failures": 0
+}

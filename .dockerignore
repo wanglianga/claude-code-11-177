@@ -1,0 +1,5 @@
+.git
+verify/shots
+verify/results.json
+__pycache__
+*.pyc
